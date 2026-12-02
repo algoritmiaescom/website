@@ -1,0 +1,55 @@
+.season-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.season-selector select, .season-selector button, .breach-label {
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: .4rem .6rem;
+  font: inherit;
+}
+
+.season-selector button, .breach-label, summary { cursor: pointer; }
+main > details { margin-top: 1rem; }
+.handle-cell { text-decoration: none; }
+.th-contest .contest-name { color: inherit; text-underline-offset: 2px; }
+.ranked-in-round { opacity: .75; font-size: .8em; }
+
+#table-body td.cell-before-join { background-color: #d1d5db; color: #374151; }
+#table-body td.cell-zero-expired { background-color: #fff; color: #374151; }
+
+#table-head th:nth-child(-n+3), #table-body td:nth-child(-n+3) {
+  position: sticky;
+  background-color: var(--panel);
+  z-index: 2;
+}
+
+#table-head th:nth-child(-n+3) { z-index: 4; }
+#table-head th:nth-child(2), #table-body td:nth-child(2) { left: var(--sticky-left-2, 46px); }
+#table-head th:nth-child(3), #table-body td:nth-child(3) {
+  left: var(--sticky-left-3, 196px);
+  box-shadow: 2px 0 4px -2px rgba(0, 0, 0, .25);
+}
+
+#ranking-table .col-ranked-score { position: static; }
+.breach-label { display: block; margin-top: .25rem; font-size: .8rem; }
+.breach { display: none; margin-top: .3rem; font-size: .85rem; min-width: 10rem; }
+.has-breach:hover .breach, .has-breach:focus-within .breach { display: block; }
+
+.ranked-deadline {
+  display: none;
+  margin-top: .25rem;
+  color: #cfcfcf;
+  line-height: 1.35;
+}
+.ranked-deadline time { white-space: nowrap; }
+
+#show-ranked-deadlines:checked ~ .table-wrapper .ranked-deadline { display: block; }
+#show-ranked-deadlines { accent-color: var(--blue); margin: 0 .35rem .75rem 0; }
+label[for="show-ranked-deadlines"] { cursor: pointer; }

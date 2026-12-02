@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ranking Intensivo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="page-title">Ranking Intensivo</h1>
+
+  <div class="legend">
+    <div class="legend-group">
+      <span class="legend-item"><span class="dot dot-blue"></span> Contest caducado (&gt;7 días)</span>
+      <span class="legend-item"><span class="dot dot-pink"></span> Aún a tiempo de virtual</span>
+      <span class="legend-item"><span class="dot dot-green"></span> Contest no realizado aún</span>
+    </div>
+    <div class="legend-group">
+      <span class="legend-item"><span class="chip chip-plus">+1</span> Hecho en tiempo</span>
+      <span class="legend-item"><span class="chip chip-zero">0</span> Pendiente, con tiempo</span>
+      <span class="legend-item"><span class="chip chip-minus">-4</span> No hecho, caducado</span>
+    </div>
+  </div>
+
+  <div id="status" class="status">Cargando datos desde Codeforces…</div>
+
+  <div class="table-wrapper">
+    <table id="ranking-table">
+      <thead id="table-head"></thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </div>
+
+  <footer class="footer">
+    Datos obtenidos en vivo desde la API pública de Codeforces. Todo el cálculo se realiza localmente en el navegador.
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

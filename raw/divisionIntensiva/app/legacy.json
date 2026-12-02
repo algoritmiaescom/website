@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "temporada_01",
+    "name": "Temporada 01",
+    "members": {
+      "Marckess": null,
+      "vokal": null,
+      "JoseRamos": null,
+      "JorgeBM": null,
+      "my_aline_09": null,
+      "Lua_kagu": null,
+      "TonyRusher": null,
+      "ailwdhy": null
+    },
+    "rounds": [
+      {
+        "ids": [
+          2264
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2266
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2267
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2269,
+          2268
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2275
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2271
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2276
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2261
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2277
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2272
+        ],
+        "extra": 24
+      },
+      {
+        "ids": [
+          2278
+        ],
+        "extra": 0
+      }
+    ]
+  },
+  {
+    "slug": "temporada_02",
+    "name": "Temporada 02",
+    "members": {
+      "Marckess": 1794373500,
+      "IvanBorquez": 1794373500,
+      "Leonardo_Toral": 1794373500,
+      "TonyRusher": 1794373500,
+      "vokal": 1794373500,
+      "Kittyk_son": 1794373500,
+      "AlexisNovo8": 1794373500,
+      "Remgagagali727": 1794373500,
+      "misael5456": 1794373500,
+      "JoseRamos": 1794373500,
+      "dot_ach": 1794373500,
+      "TheBatwave": 1794373500,
+      "coyol": 1794373500,
+      "rechargoyo": 1794373500,
+      "JorgeBM": 1794373500,
+      "Grunblinglint": 1794373500,
+      "my_aline_09": 1794373500,
+      "Covart": 1794373500,
+      "ailwdhy": 1794373500,
+      "Lua_kagu": 1794373500,
+      "hirokikiii": 1794373500,
+      "Amaya1": 1794373500,
+      "Cez_PP": 1794528300,
+      "Marv2248": 1794539100,
+      "sebascert": 1794548540,
+      "Frank_007": 1794548540,
+      "imanolgzz": 1794548540,
+      "Yaotl": 1794888000,
+      "rodrigo37": 1794888000,
+      "KarEGG": 1795119978,
+      "08amsf": 1795119978
+    },
+    "rounds": [
+      {
+        "ids": [
+          2290
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2285
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2288,
+          2287
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2289
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2292
+        ],
+        "extra": 0
+      },
+      {
+        "ids": [
+          2293
+        ],
+        "extra": 0
+      }
+    ]
+  }
+]

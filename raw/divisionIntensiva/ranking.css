@@ -1,0 +1,31 @@
+.admin-panel { max-width: 75rem; margin: 0 auto; }
+.admin-panel a { color: var(--blue); }
+.admin-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem; margin-bottom: 1rem; }
+.admin-panel form { margin-bottom: .8rem; }
+.admin-nav form, .admin-panel .access-action { margin: 0; }
+.access-action { display: inline-block; }
+.admin-panel fieldset {
+  min-inline-size: 0;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: .8rem;
+}
+.admin-panel button, .admin-panel input, .admin-panel select {
+  max-width: 100%;
+  padding: .4rem .6rem;
+  color: var(--text);
+  background: #101014;
+  border: 1px solid #4a4a55;
+  border-radius: 6px;
+  font: inherit;
+  color-scheme: dark;
+}
+.admin-panel button { cursor: pointer; }
+.admin-panel label { display: inline-grid; gap: .3rem; margin: .35rem .4rem .35rem 0; }
+.admin-panel :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.admin-panel details { margin-top: .75rem; }
+.admin-message { padding: .7rem; border-left: 3px solid var(--blue); background: var(--panel); }
+.admin-state.green { color: var(--green); }
+.admin-state.pink { color: var(--pink); }
+.admin-state.red { color: var(--red); }
