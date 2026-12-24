@@ -90,6 +90,7 @@ verify_url() {
 main() {
   require_cmd rsync
   require_cmd curl
+  require_cmd ssh
 
   echo "=== Server Upload & Verify ==="
   local host port username password local_path remote_path public_url delete_extra
